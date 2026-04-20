@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>XOIN</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<style>
+body { background:#000; color:#fff; text-align:center; font-family:sans-serif; }
+button { padding:10px; margin:10px; }
+</style>
+</head>
+
+<body>
+
+<h2>XOIN DRAMA</h2>
+
+<button onclick="play()">▶ تشغيل تجريبي</button>
+
+<div id="player"></div>
+
+<script>
+const tg = window.Telegram?.WebApp || {};
+
+function play() {
+    document.getElementById("player").innerHTML =
+    '<video width="300" controls autoplay src="https://www.w3schools.com/html/mov_bbb.mp4"></video>';
+}
+</script>
+
+</body>
+</html>
